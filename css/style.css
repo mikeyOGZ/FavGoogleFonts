@@ -1,0 +1,26 @@
+h1 { 
+    font-family: "Nabla", system-ui;
+    font-weight: 900;
+}
+.Bitcount{
+    
+    font-family: "Bitcount Prop Single", system-ui; 
+    font-weight: 900;
+}
+.Bitcountprop{
+    font-family: "Bitcount Prop Double Ink", system-ui;
+      font-weight: 900;
+}
+.Rock{
+    font-family: "Rock Salt", cursive;
+  font-weight: 900;
+  font-style: normal;
+}
+.Rubik{
+    font-family: "Rubik Gemstones", system-ui; 
+      font-weight: 900;
+}
+.Honk{
+     font-family: "Honk", system-ui;
+    font-weight: 900;
+}
